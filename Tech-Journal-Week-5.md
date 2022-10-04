@@ -57,7 +57,16 @@ Step 5. Verify full system functionality and, if applicable, implement preventiv
 Step 6. Document findings, actions, and outcomes.
 
 
+Reading Questions
 
 
+Based on the chapter, what are the three most important components to think about if you were building a computer for yourself? How about if you were building a computer for another family member?
+
+When building a computer for myself, I would be looking at CPU, RAM, and storage, because I strive for performance. When building a PC for a family member, I would honestly be looking at the same components.
+
+
+Think back to the last time you had to troubleshoot a problem with your computer. What steps did you follow? Did you follow a different set of steps than the book recommends, and if so, do you think following the book's steps would have worked out better or worse?
+
+The last time I had to troubleshoot an issue with a computer, I followed a very similar set of instructions to what the book recommends. I ran into this issue when my computer was having FTP server connectivity issues. I identified the issue, tested my theory, and went through all of the steps aside from step 6.
 
 
