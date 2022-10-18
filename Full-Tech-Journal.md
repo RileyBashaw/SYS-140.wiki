@@ -326,6 +326,11 @@ Think back to the last time you had to troubleshoot a problem with your computer
 The last time I had to troubleshoot an issue with a computer, I followed a very similar set of instructions to what the book recommends. I ran into this issue when my computer was having FTP server connectivity issues. I identified the issue, tested my theory, and went through all of the steps aside from step 6.
 
 
+
+
+
+
+
 **Week 6 Readings:**
 
 
@@ -419,3 +424,94 @@ Shared Folders would be a very useful thing tool for my day-to-day tasks, becaus
 What is the usefulness of a tool like Windows Task Manager? Have you ever used this tool in the past, and for what purposes?
 
 Tools like Task Manager are very helpful because in the past I've used it to force close applications that are having issues closing.
+
+
+
+
+
+
+**Week 7 Readings**
+
+
+Command Prompt is the most well-known command line, and Powershell is used for automation on Windows.
+
+Windows Server is an instance where you would want to use PowerShell because you use it on Server Core.
+
+Windows Preinstall Environment and Recovery Environment are places to use the command prompt, however, using PowerShell with Preinstall Environment it's better to use PowerShell.
+
+PowerShell is often better because it has more capabilities than the command prompt, due to the fact that the command prompt is an interpreter, and can handle most Microsoft-made products.
+
+Running commands in PowerShell vs command prompt allows for quicker processing of commands.
+
+Given PowerShell is object-oriented, you get an Event log that can allow you to record command outputs in things such as excel or sort them using the Sort-Object command.
+
+
+**Week 7 Readings**
+
+
+**Basic Operating Systems Overview**
+Computers run using an Operating System (OS). It is software that allows the computer to talk between software and hardware.
+
+Examples of OS's are Linux, Mac OS, Android, Chrome OS, Windows 11, 10, 8, 7, Vista, XP, etc.
+
+An OS can be either command based or provide a Graphical user interface, also known as a GUI.
+
+Files are containers that hold computer information and are readily available for the system to access.
+
+To access the command prompt on windows you can search for it in the search bar or go the start menu and access all programs, go to accessories, and choose the Command Prompt option.
+
+Given the Command Prompts importance in an OS, it is important that technicians know how to use it since it may be the only tool capable of fixing some problems.
+
+
+**Basic Windows Usage Overview**
+
+The Windows Desktop and Start Screen show any pinned applications, readily accessible programs or files on the desktop, the date and time, network connectivity, and additional utilities and functions. Depending on the OS these can vary, especially with how the user customizes it.
+
+Some OS's such as Windows 8 show live tiles, that switch periodically, to show things such as photos within your photo album.
+
+Hitting the Windows key on your keyboard brings up the start menu on Windows 10, and allows you to scroll the applications and see your utilities.
+
+
+**Windows 10 Desktop Components**
+
+Shortcuts and Tiles can be added to the desktop and start screen based on your own personal preference and default ones are often set for you.
+
+The recycling bin is an icon that allows the user to permanently delete unwanted files, otherwise, they stay there until the recycling bin is emptied.
+
+Cortana, the virtual assistant, can fulfill requests asked of it such as playing music and showing the news.
+
+The Task view allows you to see all active applications and desktops so you can view and manage specific applications if you have many open at once.
+
+
+**Managing Windows Files and Folders**
+
+Working with folders is an important skill on Windows, since in order to be a technician you need to be able to do it quickly and without making mistakes.
+
+All files have names and file types, and searching files is not case-sensitive.
+
+Files are usually organized within folders on your computer, whether it be by file type, size, or name. 
+
+Windows will normally hide the file extension (What type of file you are working with) This can be turned on within the file manager settings.
+Doing this is the same on both Windows 8 and 10.
+
+The most common different file extensions are AAX, AI, BAT, BMP, CAB, COM, DLL, DOC or DOCX, DRV, EPS, EXE, GIF, HLP, INF, and INI.
+
+When using Windows File Explorer, it will always tell you the file path at the top of the Explorer. This helps you find your way to the file if you need to look for it again, and you can copy and paste the path in the search bar to find it again as well.
+
+The Windows Explorer display options allow for you to choose what you want to see within file explorer, whether it be turning off or on file size info, file icons on thumbnails, etc.
+
+
+**Searching and Indexing**
+
+You can use the folder option in File Explorer to aid in file searches. In Windows 10 you can also use either Cortana or the search bar to find files.
+
+Within the search tab you find both online searches as well as searches within your computer, and for Windows 7 it's only local files that it will search.
+
+
+**Editing the Windows Registry**
+
+Changes to Windows are done through Control Panels and the system registry. 
+regedit and regedt32 are two ways to access the registry via the command prompt.
+
+For 64 bit versions of Windows the registry 32 and 64 bit.
+
