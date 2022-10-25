@@ -515,3 +515,43 @@ regedit and regedt32 are two ways to access the registry via the command prompt.
 
 For 64 bit versions of Windows the registry 32 and 64 bit.
 
+
+
+
+
+**Week 8 Readings**
+
+
+**I/O Interface Reading**
+
+Mode of Transfer is any way that binary is transported from an external storage device to another storage device. These methods include programmed I/O, interrupt - initiated I/O and direct memory access (DMA).
+
+Programmed I/O is where instructions from the computer's programming tell the data where to go and how it will be managed.
+
+Initiated I/O is where a signal requesting data can be prevented to allow for an I/O transfer.
+
+Direct Memory Access is where a data transfer will occur between a SSD or HDD and is only limited to the speed of the memory buses, eliminating the need to use the CPU.
+
+A Bus request is where the DMA controller is used to force the CPU to give up control of any buses. A bus grant allows the CPU to tell the DMA to take control of the buses.
+
+A burst transfer is where the DMA will return the bus after a data transfer, and the CPU is stopped in the process.
+
+Cyclic stealing is where the DMA controller will move one word at a time and afterwards will return the bus control to the CPU. In this time the CPU will delay operating for a memory cycle to allow the direct memory I/O transfer to take a memory cycle.
+
+Interleaved code is where the DMA controller will control the bus while processor is not utilizing it.
+
+
+
+**Difference between Serial and Parallel Transmission Reading**
+
+Two methods are used for transferring data between PCs, Serial and Parallel transmission.
+
+Serial transmission allows for data-bits to go from PC to PC in both directions at 8 bits per clock pulse. In Parallel transmission bits move at the same time between PCs, and is faster at transmitting bits over short distances.
+
+
+
+**Difference between Programmed and Interrupt Initiated I/O**
+
+Programmed I/O - Controlled by the PCs programs, and the CPU is utilized for transfers. This is not as efficient given the CPU is constantly on standby and cycles are wasted. This is the easier of the two to understand, however, the performance is the biggest tradeoff.
+
+Interrupted I/O - Controlled by commands given by the CPU, however, the CPU is not utilized for transfers. Given the CPU is not used, this is the most efficient means of binary transport, making it the faster of the two methods. It may be more difficult to understand given if the user uses low-level coding languages, but it is the most efficient method given its performance.
