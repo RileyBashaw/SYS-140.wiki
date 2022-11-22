@@ -569,3 +569,132 @@ What option will specify the maximum number of iterations the top program goes t
 
 Unlike Windows, the ping command will run forever by default. What option allows you to specify the number of packets ping will send before stopping?
 -c
+
+
+
+**Week 12 Readings-2**
+
+
+**Security Policy**
+BYOD, or bring your own device, can be difficult given IT has to be clear as to what is acceptable to have on the company network. Having a security policy is very important given they need to have documentation describing what is acceptable and not to make sure confidential information is not at risk.
+
+This can include guidelines regarding physical access, virtual access, antivirus, acceptable use on the network, passwords, email usage, and emergency procedures if anything bad happens within the workplace.
+
+
+**Physical Security**
+Making sure things are locked up and secure is a big part of making sure that hardware is safe when it comes to security. Using keys, locks, and more of course can help keep things protected. Using things such as electronic keycards can also be very helpful, given all information regarding them can be stored on a database, they're easy to program and recover, whoever accesses a room requiring them can be monitored, and the keys can be reprogrammed and old codes can be deactivated in order to let people in.
+
+These cards are usually programmed via RFID.
+
+One of the things that are used for documentation that is on-hand (Via printed on paper) can be shredded and have a certificate of destruction or proof of incineration made for them, so the company has reassurance that the files have been destroyed.
+
+Multifactor Authentication is great because it provides an extra layer of security for a given account, since if someone manages to get through the first layer of security (usually the username and password) they then have to get through using biometrics such as fingerprints, retina scan, etc, or additional cards, USB security keys, etc.
+
+Biometrics are used for login for things such as rooms and devices, and phones are a great example of it. It's harder to lose and harder to bypass given it's using someone's physical being. This can include your fingerprints, facial recognition, hand scanning, eye scanning, or even voice recognition.
+
+
+
+**User Education**
+
+
+**Security Threats and Vulnerabilities**
+There are a few different types of Malware:
+Spyware, which collects your personal information without you knowing it's there.
+
+A virus, which makes itself known by doing something harsh to the computer, such as displaying messages, prevents it from booting or making it run slow, 
+or even changes your computers properties/permissions and can log keystrokes on the PC.
+
+A worm spreads between devices while being quite and may not make itself noticeable.
+
+A Trojan will disguise itself until it's on your system and gain access to your device that you don't intend to give it.
+
+A Rootkit will gain access to administrative powers on your PC.
+
+Ransomware will lock up parts of your device and try to force you to pay money in order to release it.
+
+There are many symptoms of a virus on your computer, however, taking action on anything out of the blue on your computer is often the safest measure for those who do not know much about computers.
+
+
+**Social Engineering**
+Tricks people into giving out information, such as scam calls, emails, and online surveys that try to get you to give personal information, and more.
+
+
+**Phishing**
+Phishing is done by trying to get someone to believe information sent to them and get personal information out of the person who is tricked.
+
+
+**Security Attacks**
+Access is where you use dictionaries to access accounts, databases, and more on devices.
+
+A backdoor allows for access to something by bypassing security measures.
+
+A botnet spreads from device to device and essentially takes them over.
+
+Brute force is trying over and over to get into someones account via using all key combos.
+
+DoS is overloading network device to cut off internet to other devices on the network.
+
+DDoS is attacking a device on a network and taking it offline by overwhelming it with network packets.
+
+A man-in-the-middle attack is  getting between the sender and receiver on the network and using it to access the information.
+
+Reconnaissance is where you try to get information about a network before doing additional attacks, such as checking packets, pinging, etc.
+
+A replay is resending network login information to try to get into a network.
+
+A smurf is used to ping a lot of network traffic and cut off internet access to the devices.
+
+Spoofing is faking an ethernet device ID in order to gain the redirected traffic on your spoofed device.
+
+TCP and IP hijacking is stealing an IP address in order to get into a network.
+
+Using a Vulnerability scanner allows for you to see weaknesses in the network, like open ports, out of date software, and unpatched Operating Systems.
+
+Zero Day attacks are when a vulnerability is found in software but fixed immediately.
+
+A Zombie is a device controlled by someone or just meant to complete tasks that cause harm.
+
+
+
+
+**Permissions**
+
+
+**Share Permissions**
+Share permissions allow for you to share the folder with other users if attached to a network, and for you to change whether or not it requires administrative privileges.
+
+
+**NTFS Permissions**
+On an NTFS partition for a drive, you can allow for sharing a folder. You can allow for full control, modify capabilities, read and execute, list folder contents, read, and write. This allows for a variety of different permissions, so you can add them to users accordingly.
+
+Inherited permissions are ones that are taken from the previous folder permissions. For instance, if someone creates a folder within a folder with write-only permissions, the new folder inherits those permissions.
+
+Effective permissions are where you can combine permissions, both personal permissions permitted to specific users, and group permissions.
+
+
+
+
+**Protecting The Operating System And Data**
+
+
+**Introduction Section**
+Some things that are important to protect the OS and data are using the NTFS file system, making sure that Windows is up to date, having additional boot devices, installing antivirus, encrypting data, and putting OS files on additional partitions. More things include updating firmware and drivers, providing adequate Virtual Machine protection, and creating restore points for the OS.
+
+**Backups**
+Backing up your drives is very crucial especially if you don't want to lose important data. Backing up your data consistently is very important to allow for recent info to be backed up. Can be backed up to multiple types of media.
+
+Good in case of hard drive failures.
+
+
+
+**Guiding Questions**
+When it comes to security policies, if an organization doesn't have any in place, which would you put in place in order from most urgent to least urgent in Table 18.1.  Please provide a brief explanation why.
+
+I would implement them in this order: physical access, password, antivirus, remote access, email usage, acceptable use, and then emergency procedures. This is because having physical access on top of additional stuff such as having passwords and antivirus, due to the importance of having the security in place before teaching how to prevent security threats and what to do in the case of them.
+
+
+Which form of multifactor authentication could be implemented on Skiff 100 computers to prevent someone from being able to log in if they stole credentials?  (Refer back to Table 18.1) Why did you choose those options?
+
+I would recommend using both a password and keycard use, because we could use our preassigned Student ID Cards to get into our systems, assuming the system admins can implement this into the school computers, to verify the students are who they log in as.
+
+
