@@ -555,3 +555,17 @@ Serial transmission allows for data-bits to go from PC to PC in both directions 
 Programmed I/O - Controlled by the PCs programs, and the CPU is utilized for transfers. This is not as efficient given the CPU is constantly on standby and cycles are wasted. This is the easier of the two to understand, however, the performance is the biggest tradeoff.
 
 Interrupted I/O - Controlled by commands given by the CPU, however, the CPU is not utilized for transfers. Given the CPU is not used, this is the most efficient means of binary transport, making it the faster of the two methods. It may be more difficult to understand given if the user uses low-level coding languages, but it is the most efficient method given its performance.
+
+
+
+
+**Linux Lab: Using Command-Line Programs**
+
+What options makes ls not ignore entries starting with a period?
+-a and --all.
+
+What option will specify the maximum number of iterations the top program goes through before ending?
+-n
+
+Unlike Windows, the ping command will run forever by default. What option allows you to specify the number of packets ping will send before stopping?
+-c
