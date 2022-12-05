@@ -698,3 +698,70 @@ Which form of multifactor authentication could be implemented on Skiff 100 compu
 I would recommend using both a password and keycard use, because we could use our preassigned Student ID Cards to get into our systems, assuming the system admins can implement this into the school computers, to verify the students are who they log in as.
 
 
+
+
+**Week 12 Tech Journal Entry**
+
+
+**CIA Triad Document**
+There are three parts of the information security model: Information States, Information Security Properties, and Security Measures.
+
+Information security properties have three different properties: Availability, Confidentiality, and Integrity, which different organizations will have different desires for.
+
+Information States are where information will exist in ram or through a wire temporarily, where the information can only be captured while the data still exists.
+
+Security measures are where companies/organizations secure their information to prevent potential security breaches.
+
+Information Security Properties are confidentiality, where there's the reassurance that the information is safe and only accessible via verified viewers, Integrity, where the information is secure and remains true to its original/actual meaning, and Availability, which determines that it's available to those that need to access it have that access.
+
+Information states are where information systems are protected within multiple states, like being in a system RAM, on a file server, while being sent over a network or via mail servers/routers, etc. Making sure that the data is safely discarded is very important to maintain safety/privacy.
+
+
+
+**Chapter 18 Textbook Readings**
+
+
+**Malware Removal**
+Removing malware from a system can help speed it up, and prevent it from crashing and locking up. Malware can cause a multitude of different issues with your PC, removing files, changing its behavior, etc. Ideally to remove malware, what you want to do is identify the problems, remove the device's access to the internet/network, and disable system restore so the malware won't end up on the restore point of the system. After this, you want to update the antivirus/malware, rescan the system for issues, and manually delete anything suspicious on the PC.
+
+
+**Digital Security Certificates**
+A digital security certificate is something that allows for access to restricted information. Something like this is usually generated with a public and private key, so the information can be unencrypted.
+
+
+**Firewalls**
+When a computer connects to the internet, it connects behind a firewall, which helps prevent attacks on the computer, whether it's blocking unpermitted access to the network or packets. It allows only for certain traffic to go through that the firewall allows via ports.
+
+
+**Whitelists and Blacklists**
+Whitelists and blacklists are created to either allow certain people or prevent certain people from accessing information. Blacklists prevent certain people from accessing information, and whitelists allow for people with certain permissions to view information.
+
+**DMZ**
+A DMZ is a demilitarized zone that allows the general public to access their public servers/information and only shows what the organization wants the public to have access to. 
+
+**NAT/PAT**
+NAT is used for converting private IPs into public ones that can be seen by things such as websites, and any network outside of your own. PAT (Also known as Port address translation) happens in a similar manner where the private IP is converted to the public IP but makes it with a corresponding port number.
+
+
+**Remote Access To Network Devices**
+Remote Access to Network Devices allows people to work on computers remotely, whether it be desktop access to a full fledge computer, NAS storage for files, a dedicated server, and more. Remote access must be secured in a way that gives a proper authentication process, so the information being accessed remotely is seen by those that have authentication.
+
+**Wireless Network Security Overview**
+Wireless security was originally insecure, however over time it gained more security as it grew. SAFER+ is used for the security of Bluetooth, another wireless network type, and depending on the type of hardware you have to pick up signals from stuff like wireless network signals, it can be read very easily.
+
+
+**Guiding Questions**
+
+_Why would you boot into Safe Mode to run an antivirus scan?_
+
+You would boot into safe mode to run an antivirus scan to make sure no unnecessary or additional programs are running, and that Windows is running in its most dumbed down and simple form, therefore it is able to find viruses easier and faster.
+
+
+_Based on what you’ve learned about processes and how programs are managed in memory, is it a good idea or bad idea to restart a computer after a suspected infection?_
+
+This would be a bad idea because ideally, you want to find the issue before it potentially causes your PC to boot-loop or behaves differently. A virus/malware could also cause changes upon the next bootup of your PC, so isolating the issue as soon as you notice something off is ideal.
+
+
+_What is the native antivirus tool for Windows?  How does it compare to other antivirus products?_
+
+The native "Antivirus tool" for Windows is Windows Defender, and it does nothing by comparison to most antivirus programs. By comparison, it's a sheet of wax paper and something like Macafee would be a sheet of metal.
